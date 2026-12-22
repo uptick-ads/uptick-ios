@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/UptickSDK-Swift.h</key>
 		<data>
-		YNXYmXaLhcl6nb7K06nUS6nKfp0=
+		DPCwzvSoZgK5It8ul2iSBnXYX5I=
 		</data>
 		<key>Headers/UptickSDK.h</key>
 		<data>
@@ -18,43 +18,43 @@
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		5sLXVUh4MbXx8BK+lEMD6acjdnk=
+		0mbsOsxMA/A9n5hjCk45Ky5h0mE=
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		OlY28sQSygIXWfAOqcZGckftxDA=
+		If3J/osXeg4IvgXGsPpr+Q0ZHnk=
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		wWXvDtO/fGglTNJ1xMsfQ8V2p3g=
+		Gqmh1gCZ0+fhzb4h2lZ/kz60UdU=
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		OlY28sQSygIXWfAOqcZGckftxDA=
+		If3J/osXeg4IvgXGsPpr+Q0ZHnk=
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ttfCawrH7d8U96PZyN94/kFOgBc=
+		lQs7kW58mYTIfbbNIIQqnk8NCDg=
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		5sLXVUh4MbXx8BK+lEMD6acjdnk=
+		0mbsOsxMA/A9n5hjCk45Ky5h0mE=
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Xe4FZba4FfKubA3tk8dN8xO8zAk=
+		NIyCvYk902mAxTdvfEVnLVMwtEw=
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		jb2kCLHBoC5nnmMK+vn9NEYz010=
+		1rpC6i+ng0/l6cDNYi0a++zW2UE=
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Xe4FZba4FfKubA3tk8dN8xO8zAk=
+		NIyCvYk902mAxTdvfEVnLVMwtEw=
 		</data>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4wxtvNxeT3bDjUrVbVr83f23lVc=
+		T3070kuGmdIJ65/NURf0eJsXG60=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YOgvcVKyMHw5p2YtEEVrIf65GhxAzLBlWH4AuboFqA0=
+			9k24/q6zj60fwRKdKN7+DrGd7BMMnZR0WvfL2TzNaE0=
 			</data>
 		</dict>
 		<key>Headers/UptickSDK.h</key>
@@ -81,70 +81,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fUPr6KkfDKCgMq2lsfgg1/uikmO60gs0X7iOXH6x3oA=
+			0vj5RjshuE/E3qUCk7fpfimLaMFxyznxrVphqu5eIw4=
 			</data>
 		</dict>
 		<key>Modules/UptickSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			X5Skduw9mWxqJZfYe+NHOz3mguOS2FlYCjQ1t4J8xIc=
+			0ru5L9Cp1dtlv47YQwY3SmH3CPuQ/hhLkQ6qOjdO9Yk=
 			</data>
 		</dict>
 		<key>Modules/UptickSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fY2efib6IaaqiZkib6V86oiquYNO351oC9JWRsaFPbw=
+			Yj/lrZI4QE3jAwjtkM54yOO/QqLG4uUZcQot3TcaENs=
 			</data>
 		</dict>
 		<key>Modules/UptickSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			X5Skduw9mWxqJZfYe+NHOz3mguOS2FlYCjQ1t4J8xIc=
+			0ru5L9Cp1dtlv47YQwY3SmH3CPuQ/hhLkQ6qOjdO9Yk=
 			</data>
 		</dict>
 		<key>Modules/UptickSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sTamAKvQ4TsWlVLvI4ljTDMAnvURBAARVtPaCHqoG7E=
+			JHIJev0sKCAPdwYHG3mxL36kM0bTKfWuxSwsA+t7z6A=
 			</data>
 		</dict>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fUPr6KkfDKCgMq2lsfgg1/uikmO60gs0X7iOXH6x3oA=
+			0vj5RjshuE/E3qUCk7fpfimLaMFxyznxrVphqu5eIw4=
 			</data>
 		</dict>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rh6nOKXMC7sLTKq1Pa/IQwFH2uX18VYp5/anMRaQ6a8=
+			AHh9NS4DWAPuH9bEVoDbllbs61YL1mHIkx/f0cE1ExA=
 			</data>
 		</dict>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MLlJXaEE4fq0tYtd9rO+zG7MFBSvYMuvTfb+YYRLV8w=
+			cSWFkV6WJz5UCEICIaXk7DlkrPoBrAT9e1QUvbgGj1U=
 			</data>
 		</dict>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rh6nOKXMC7sLTKq1Pa/IQwFH2uX18VYp5/anMRaQ6a8=
+			AHh9NS4DWAPuH9bEVoDbllbs61YL1mHIkx/f0cE1ExA=
 			</data>
 		</dict>
 		<key>Modules/UptickSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fjr9hrFVKOKBFFuWDIlbo4QyqWIJK6+phXT5m/EbvPE=
+			Yq1r4rC0XtnRVKaxmYoAEMA8HCZ0IyYmBytD9/gn7Yk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

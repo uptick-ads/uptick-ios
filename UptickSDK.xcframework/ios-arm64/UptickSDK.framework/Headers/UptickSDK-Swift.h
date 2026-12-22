@@ -308,21 +308,19 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #if defined(__OBJC__)
 
 @class NSCoder;
-SWIFT_CLASS("_TtC9UptickSDK8IconView")
-@interface IconView : UIView
-- (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
-- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)_ SWIFT_UNAVAILABLE;
-@end
-
+/// The view an app places and passes to <code>UptickManager.activateAd(in:withID:siteUrl:parameters:)</code>.
+/// An inline offer draws inside it and the view’s intrinsic height follows the offer; a popup offer draws over the app, and the view itself takes no height.
 SWIFT_CLASS("_TtC9UptickSDK12UptickAdView")
 @interface UptickAdView : UIView
 - (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)_ SWIFT_UNAVAILABLE;
+@property (nonatomic, readonly) CGSize intrinsicContentSize;
+- (void)layoutSubviews;
+- (void)didMoveToWindow;
 @end
 
 @class NSString;
 @class Offer;
-@class UIColor;
 SWIFT_CLASS("_TtC9UptickSDK13UptickManager") SWIFT_AVAILABILITY(ios_app_extension,unavailable)
 @interface UptickManager : NSObject
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) UptickManager * _Nonnull shared;)
@@ -334,9 +332,6 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) UptickManage
 @property (nonatomic, copy) void (^ _Nullable onViewedOffer)(Offer * _Nonnull);
 @property (nonatomic, copy) void (^ _Nullable onAcceptedOffer)(Offer * _Nonnull);
 @property (nonatomic, copy) void (^ _Nullable onRejectedOffer)(Offer * _Nonnull);
-@property (nonatomic, strong) UIColor * _Nonnull backgroundColor;
-@property (nonatomic, strong) UIColor * _Nonnull primaryColor;
-@property (nonatomic, strong) UIColor * _Nonnull secondaryColor;
 /// Public method to activate an ad in the provided <code>UptickAdView</code>.
 /// This method activates an ad within the specified view using a given integration ID. Optionally, additional parameters
 /// can be provided for ad customization. The method sets the current object as the delegate for <code>uptickService</code> to receive

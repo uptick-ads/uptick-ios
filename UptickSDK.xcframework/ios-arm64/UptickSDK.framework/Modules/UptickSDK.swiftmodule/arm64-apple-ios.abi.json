@@ -16,31 +16,13 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
+        "moduleName": "UptickSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
       },
       {
         "kind": "Import",
@@ -55,9 +37,63 @@
         "printedName": "UptickAdView",
         "children": [
           {
+            "kind": "Var",
+            "name": "intrinsicContentSize",
+            "printedName": "intrinsicContentSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@UptickSDK@objc(cs)UptickAdView(py)intrinsicContentSize",
+            "mangledName": "$s9UptickSDK0A6AdViewC20intrinsicContentSizeSo6CGSizeVvp",
+            "moduleName": "UptickSDK",
+            "overriding": true,
+            "objc_name": "intrinsicContentSize",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@UptickSDK@objc(cs)UptickAdView(im)intrinsicContentSize",
+                "mangledName": "$s9UptickSDK0A6AdViewC20intrinsicContentSizeSo6CGSizeVvg",
+                "moduleName": "UptickSDK",
+                "overriding": true,
+                "objc_name": "intrinsicContentSize",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Function",
-            "name": "showShimmerV2",
-            "printedName": "showShimmerV2()",
+            "name": "layoutSubviews",
+            "printedName": "layoutSubviews()",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -66,20 +102,25 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:9UptickSDK0A6AdViewC13showShimmerV2yyF",
-            "mangledName": "$s9UptickSDK0A6AdViewC13showShimmerV2yyF",
+            "usr": "c:@M@UptickSDK@objc(cs)UptickAdView(im)layoutSubviews",
+            "mangledName": "$s9UptickSDK0A6AdViewC14layoutSubviewsyyF",
             "moduleName": "UptickSDK",
+            "overriding": true,
+            "objc_name": "layoutSubviews",
             "declAttributes": [
+              "Dynamic",
+              "ObjC",
               "Preconcurrency",
-              "Custom"
+              "Custom",
+              "AccessControl",
+              "Override"
             ],
-            "isFromExtension": true,
             "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
-            "name": "hideShimmerV2",
-            "printedName": "hideShimmerV2()",
+            "name": "didMoveToWindow",
+            "printedName": "didMoveToWindow()",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -88,217 +129,25 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:9UptickSDK0A6AdViewC13hideShimmerV2yyF",
-            "mangledName": "$s9UptickSDK0A6AdViewC13hideShimmerV2yyF",
+            "usr": "c:@M@UptickSDK@objc(cs)UptickAdView(im)didMoveToWindow",
+            "mangledName": "$s9UptickSDK0A6AdViewC15didMoveToWindowyyF",
             "moduleName": "UptickSDK",
+            "overriding": true,
+            "objc_name": "didMoveToWindow",
             "declAttributes": [
+              "Dynamic",
+              "ObjC",
               "Preconcurrency",
-              "Custom"
+              "Custom",
+              "AccessControl",
+              "Override"
             ],
-            "isFromExtension": true,
             "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
         "usr": "c:@M@UptickSDK@objc(cs)UptickAdView",
         "mangledName": "$s9UptickSDK0A6AdViewC",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "Preconcurrency",
-          "Custom",
-          "AccessControl",
-          "ObjC"
-        ],
-        "superclassUsr": "c:objc(cs)UIView",
-        "hasMissingDesignatedInitializers": true,
-        "inheritsConvenienceInitializers": true,
-        "superclassNames": [
-          "UIKit.UIView",
-          "UIKit.UIResponder",
-          "ObjectiveC.NSObject"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "__DefaultCustomPlaygroundQuickLookable",
-            "printedName": "__DefaultCustomPlaygroundQuickLookable",
-            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
-            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "IconView",
-        "printedName": "IconView",
-        "declKind": "Class",
-        "usr": "c:@M@UptickSDK@objc(cs)IconView",
-        "mangledName": "$s9UptickSDK8IconViewC",
         "moduleName": "UptickSDK",
         "declAttributes": [
           "Preconcurrency",
@@ -397,12 +246,12 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "UptickSDK",
         "declAttributes": [
-          "RawDocComment"
+          "AccessControl"
         ]
       },
       {
@@ -414,33 +263,91 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
+        "name": "Foundation",
+        "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "UptickSDK"
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "UptickSDK",
         "declAttributes": [
-          "RawDocComment"
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "UptickSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "UptickSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "UptickSDK",
+        "declAttributes": [
+          "AccessControl"
         ]
       },
       {
@@ -448,10 +355,144 @@
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
         "moduleName": "UptickSDK",
         "declAttributes": [
-          "RawDocComment"
+          "AccessControl"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "UptickSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "UptickSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "UptickSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "UptickSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "UptickSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "UptickSDK"
       },
       {
         "kind": "Import",
@@ -868,73 +909,8 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "UptickSDK"
       },
@@ -972,67 +948,6 @@
         "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
       },
       {
         "kind": "TypeDecl",
@@ -1266,47 +1181,6 @@
               },
               {
                 "kind": "Var",
-                "name": "rejectButton",
-                "printedName": "rejectButton",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIButton",
-                    "printedName": "UIKit.UIButton",
-                    "usr": "c:objc(cs)UIButton"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:9UptickSDK0A4DataO5OfferC12rejectButtonSo8UIButtonCvp",
-                "mangledName": "$s9UptickSDK0A4DataO5OfferC12rejectButtonSo8UIButtonCvp",
-                "moduleName": "UptickSDK",
-                "declAttributes": [
-                  "AccessControl",
-                  "RawDocComment"
-                ],
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "UIButton",
-                        "printedName": "UIKit.UIButton",
-                        "usr": "c:objc(cs)UIButton"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:9UptickSDK0A4DataO5OfferC12rejectButtonSo8UIButtonCvg",
-                    "mangledName": "$s9UptickSDK0A4DataO5OfferC12rejectButtonSo8UIButtonCvg",
-                    "moduleName": "UptickSDK",
-                    "accessorKind": "get"
-                  }
-                ]
-              },
-              {
-                "kind": "Var",
                 "name": "isLast",
                 "printedName": "isLast",
                 "children": [
@@ -1485,51 +1359,6 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "UptickSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "CoreGraphics",
-        "printedName": "CoreGraphics",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "UptickSDK"
-      },
-      {
-        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -1589,6 +1418,59 @@
             "usr": "s:9UptickSDK0A5ErrorO14invalidSiteUrlyACSScACmF",
             "mangledName": "$s9UptickSDK0A5ErrorO14invalidSiteUrlyACSScACmF",
             "moduleName": "UptickSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "unsupportedPayloadShape",
+            "printedName": "unsupportedPayloadShape",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(UptickSDK.UptickError.Type) -> (Swift.String) -> UptickSDK.UptickError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> UptickSDK.UptickError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UptickError",
+                        "printedName": "UptickSDK.UptickError",
+                        "usr": "s:9UptickSDK0A5ErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "UptickSDK.UptickError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UptickError",
+                        "printedName": "UptickSDK.UptickError",
+                        "usr": "s:9UptickSDK0A5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9UptickSDK0A5ErrorO23unsupportedPayloadShapeyACSScACmF",
+            "mangledName": "$s9UptickSDK0A5ErrorO23unsupportedPayloadShapeyACSScACmF",
+            "moduleName": "UptickSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2915,309 +2797,6 @@
             ]
           },
           {
-            "kind": "Var",
-            "name": "backgroundColor",
-            "printedName": "backgroundColor",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "UIColor",
-                "printedName": "UIKit.UIColor",
-                "usr": "c:objc(cs)UIColor"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@UptickSDK@objc(cs)UptickManager(py)backgroundColor",
-            "mangledName": "$s9UptickSDK0A7ManagerC15backgroundColorSo7UIColorCvp",
-            "moduleName": "UptickSDK",
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage",
-              "AccessControl",
-              "ObjC",
-              "RawDocComment"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIColor",
-                    "printedName": "UIKit.UIColor",
-                    "usr": "c:objc(cs)UIColor"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@UptickSDK@objc(cs)UptickManager(im)backgroundColor",
-                "mangledName": "$s9UptickSDK0A7ManagerC15backgroundColorSo7UIColorCvg",
-                "moduleName": "UptickSDK",
-                "implicit": true,
-                "declAttributes": [
-                  "Final",
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIColor",
-                    "printedName": "UIKit.UIColor",
-                    "usr": "c:objc(cs)UIColor"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@UptickSDK@objc(cs)UptickManager(im)setBackgroundColor:",
-                "mangledName": "$s9UptickSDK0A7ManagerC15backgroundColorSo7UIColorCvs",
-                "moduleName": "UptickSDK",
-                "implicit": true,
-                "declAttributes": [
-                  "Final",
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:9UptickSDK0A7ManagerC15backgroundColorSo7UIColorCvM",
-                "mangledName": "$s9UptickSDK0A7ManagerC15backgroundColorSo7UIColorCvM",
-                "moduleName": "UptickSDK",
-                "implicit": true,
-                "declAttributes": [
-                  "Final",
-                  "Available"
-                ],
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "primaryColor",
-            "printedName": "primaryColor",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "UIColor",
-                "printedName": "UIKit.UIColor",
-                "usr": "c:objc(cs)UIColor"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@UptickSDK@objc(cs)UptickManager(py)primaryColor",
-            "mangledName": "$s9UptickSDK0A7ManagerC12primaryColorSo7UIColorCvp",
-            "moduleName": "UptickSDK",
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage",
-              "AccessControl",
-              "ObjC",
-              "RawDocComment"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIColor",
-                    "printedName": "UIKit.UIColor",
-                    "usr": "c:objc(cs)UIColor"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@UptickSDK@objc(cs)UptickManager(im)primaryColor",
-                "mangledName": "$s9UptickSDK0A7ManagerC12primaryColorSo7UIColorCvg",
-                "moduleName": "UptickSDK",
-                "implicit": true,
-                "declAttributes": [
-                  "Final",
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIColor",
-                    "printedName": "UIKit.UIColor",
-                    "usr": "c:objc(cs)UIColor"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@UptickSDK@objc(cs)UptickManager(im)setPrimaryColor:",
-                "mangledName": "$s9UptickSDK0A7ManagerC12primaryColorSo7UIColorCvs",
-                "moduleName": "UptickSDK",
-                "implicit": true,
-                "declAttributes": [
-                  "Final",
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:9UptickSDK0A7ManagerC12primaryColorSo7UIColorCvM",
-                "mangledName": "$s9UptickSDK0A7ManagerC12primaryColorSo7UIColorCvM",
-                "moduleName": "UptickSDK",
-                "implicit": true,
-                "declAttributes": [
-                  "Final",
-                  "Available"
-                ],
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "secondaryColor",
-            "printedName": "secondaryColor",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "UIColor",
-                "printedName": "UIKit.UIColor",
-                "usr": "c:objc(cs)UIColor"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@UptickSDK@objc(cs)UptickManager(py)secondaryColor",
-            "mangledName": "$s9UptickSDK0A7ManagerC14secondaryColorSo7UIColorCvp",
-            "moduleName": "UptickSDK",
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage",
-              "AccessControl",
-              "ObjC",
-              "RawDocComment"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIColor",
-                    "printedName": "UIKit.UIColor",
-                    "usr": "c:objc(cs)UIColor"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@UptickSDK@objc(cs)UptickManager(im)secondaryColor",
-                "mangledName": "$s9UptickSDK0A7ManagerC14secondaryColorSo7UIColorCvg",
-                "moduleName": "UptickSDK",
-                "implicit": true,
-                "declAttributes": [
-                  "Final",
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIColor",
-                    "printedName": "UIKit.UIColor",
-                    "usr": "c:objc(cs)UIColor"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@UptickSDK@objc(cs)UptickManager(im)setSecondaryColor:",
-                "mangledName": "$s9UptickSDK0A7ManagerC14secondaryColorSo7UIColorCvs",
-                "moduleName": "UptickSDK",
-                "implicit": true,
-                "declAttributes": [
-                  "Final",
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:9UptickSDK0A7ManagerC14secondaryColorSo7UIColorCvM",
-                "mangledName": "$s9UptickSDK0A7ManagerC14secondaryColorSo7UIColorCvM",
-                "moduleName": "UptickSDK",
-                "implicit": true,
-                "declAttributes": [
-                  "Final",
-                  "Available"
-                ],
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
             "kind": "Function",
             "name": "activateAd",
             "printedName": "activateAd(in:withID:siteUrl:parameters:)",
@@ -3414,352 +2993,884 @@
     {
       "filePath": "\/Users\/runner\/Library\/Developer\/Xcode\/DerivedData\/UptickSDK-evrzffimyrwrlphdwpcdesjpqssd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/UptickSDK\/IntermediateBuildFilesPath\/UptickSDK.build\/Release-iphoneos\/UptickSDK.build\/DerivedSources\/UptickSDKVersion.swift",
       "kind": "StringLiteral",
-      "offset": 138,
+      "offset": 224,
       "length": 14,
-      "value": "\"2026.10.27+3\""
+      "value": "\"2026.12.22+1\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickAdView.swift",
+      "filePath": "\/Users\/runner\/Library\/Developer\/Xcode\/DerivedData\/UptickSDK-evrzffimyrwrlphdwpcdesjpqssd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/UptickSDK\/IntermediateBuildFilesPath\/UptickSDK.build\/Release-iphoneos\/UptickSDK.build\/DerivedSources\/UptickSDKVersion.swift",
       "kind": "StringLiteral",
-      "offset": 938,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickAdView.swift",
-      "kind": "StringLiteral",
-      "offset": 972,
-      "length": 14,
-      "value": "\"template_001\""
+      "offset": 364,
+      "length": 7,
+      "value": "\"2.0.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1466,
+      "offset": 1803,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2659,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1776,
+      "offset": 2761,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1838,
+      "offset": 2992,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v2\/OfferViewsV2\/ModalSegmentV2.swift",
-      "kind": "BooleanLiteral",
-      "offset": 677,
-      "length": 5,
-      "value": "false"
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4140,
+      "length": 1,
+      "value": "0"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 64,
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4244,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentAttributedTextView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1892,
       "length": 7,
-      "value": "\"https\""
+      "value": "100000"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 184,
-      "length": 16,
-      "value": "\"api.uptick.com\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 246,
-      "length": 33,
-      "value": "\"\/places\/integrationId\/flows\/new\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 311,
-      "length": 47,
-      "value": "\"\/places\/integrationId\/flows\/flowId\/offers\/new\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 391,
-      "length": 11,
-      "value": "\"placement\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 435,
-      "length": 20,
-      "value": "\"order_confirmation\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 488,
-      "length": 12,
-      "value": "\"first_name\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 535,
-      "length": 14,
-      "value": "\"country_code\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 583,
-      "length": 13,
-      "value": "\"total_price\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 633,
-      "length": 16,
-      "value": "\"shipping_price\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 684,
-      "length": 4,
-      "value": "\"ev\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 723,
-      "length": 14,
-      "value": "\"offer_viewed\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 765,
-      "length": 12,
-      "value": "\"first_name\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/ActionButton.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentAttributedTextView.swift",
       "kind": "BooleanLiteral",
-      "offset": 313,
+      "offset": 3554,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/OfferViews\/OfferView.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 183,
+      "length": 2,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 195,
+      "length": 2,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 238,
+      "length": 3,
+      "value": "480"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 282,
+      "length": 3,
+      "value": "768"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2092,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2102,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2113,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2122,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6954,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentAttributes.swift",
+      "kind": "Dictionary",
+      "offset": 9323,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentBehavior.swift",
+      "kind": "Dictionary",
+      "offset": 2806,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentBehavior.swift",
       "kind": "Array",
-      "offset": 235,
+      "offset": 2830,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Colors.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentChildrenView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4436,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentChildrenView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6730,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentFormState.swift",
+      "kind": "Dictionary",
+      "offset": 3494,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentLayoutViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 235,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentLayoutViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 440,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentLayoutViews.swift",
+      "kind": "Dictionary",
+      "offset": 660,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentLayoutViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1883,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentLayoutViews.swift",
+      "kind": "Dictionary",
+      "offset": 1941,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentNode.swift",
+      "kind": "StringLiteral",
+      "offset": 442,
+      "length": 14,
+      "value": "\"block_layout\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentNode.swift",
+      "kind": "StringLiteral",
+      "offset": 576,
+      "length": 15,
+      "value": "\"inline_layout\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentNode.swift",
+      "kind": "StringLiteral",
+      "offset": 694,
+      "length": 12,
+      "value": "\"text_badge\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentNode.swift",
+      "kind": "StringLiteral",
+      "offset": 756,
+      "length": 12,
+      "value": "\"text_input\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentMediaViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2260,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentMediaViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2280,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentMediaViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2377,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentMediaViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2455,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentMediaViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2481,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentMediaViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2488,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentResolver.swift",
+      "kind": "IntegerLiteral",
+      "offset": 370,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentResolver.swift",
+      "kind": "Dictionary",
+      "offset": 1365,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentResolver.swift",
+      "kind": "BooleanLiteral",
+      "offset": 19736,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentRenderModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1588,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentRenderModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1738,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentRenderModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1873,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentRenderModel.swift",
+      "kind": "Array",
+      "offset": 2959,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentRenderModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5343,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 521,
+      "length": 9,
+      "value": "\"x-tight\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 595,
+      "length": 9,
+      "value": "\"x-loose\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 626,
+      "length": 10,
+      "value": "\"2x-loose\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 660,
+      "length": 10,
+      "value": "\"3x-loose\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 1613,
+      "length": 10,
+      "value": "\"2x-small\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 1642,
+      "length": 9,
+      "value": "\"x-small\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 1716,
+      "length": 9,
+      "value": "\"x-large\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 1747,
+      "length": 10,
+      "value": "\"2x-large\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 2555,
+      "length": 10,
+      "value": "\"2x-small\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 2584,
+      "length": 9,
+      "value": "\"x-small\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 2658,
+      "length": 9,
+      "value": "\"x-large\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 2689,
+      "length": 10,
+      "value": "\"2x-large\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 2723,
+      "length": 10,
+      "value": "\"3x-large\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 2756,
+      "length": 10,
+      "value": "\"4x-large\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3589,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 4031,
+      "length": 7,
+      "value": "\"white\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4058,
+      "length": 8,
+      "value": "0xFFFFFF"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 4077,
+      "length": 13,
+      "value": "\"lightergray\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4110,
+      "length": 8,
+      "value": "0xE5E7EB"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 4129,
+      "length": 11,
+      "value": "\"lightgray\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4160,
+      "length": 8,
+      "value": "0x9CA3AF"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 4179,
+      "length": 6,
+      "value": "\"gray\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4205,
+      "length": 8,
+      "value": "0x6B7280"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 4224,
+      "length": 10,
+      "value": "\"darkgray\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4254,
+      "length": 8,
+      "value": "0x374151"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 4273,
+      "length": 7,
+      "value": "\"black\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4300,
+      "length": 8,
+      "value": "0x000000"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4447,
+      "length": 8,
+      "value": "0x888888"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4602,
+      "length": 8,
+      "value": "0xE5E7EB"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5618,
+      "length": 8,
+      "value": "0x1F2937"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5731,
+      "length": 8,
+      "value": "0xE5E7EB"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5831,
+      "length": 8,
+      "value": "0xF3F4F6"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5943,
+      "length": 8,
+      "value": "0x374151"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6001,
+      "length": 8,
+      "value": "0xD1D5DB"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6057,
+      "length": 8,
+      "value": "0x4B5563"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9468,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 9712,
+      "length": 9,
+      "value": "\"x-large\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 9956,
+      "length": 10,
+      "value": "\"2x-small\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 9985,
+      "length": 9,
+      "value": "\"x-small\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "IntegerLiteral",
+      "offset": 10511,
+      "length": 3,
+      "value": "800"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 10661,
+      "length": 14,
+      "value": "\"inline_block\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 11019,
+      "length": 15,
+      "value": "\"space-between\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 11322,
+      "length": 5,
+      "value": "\"25%\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 11344,
+      "length": 5,
+      "value": "\"50%\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/SegmentTokens.swift",
+      "kind": "StringLiteral",
+      "offset": 11375,
+      "length": 5,
+      "value": "\"75%\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentTextViews.swift",
+      "kind": "Dictionary",
+      "offset": 6527,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentTextViews.swift",
+      "kind": "Array",
+      "offset": 6558,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/Views\/SegmentTextViews.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6813,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 762,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 783,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 806,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 832,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 862,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2039,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7419,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7429,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7438,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "FloatLiteral",
+      "offset": 7448,
+      "length": 3,
+      "value": "0.4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8069,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8094,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8223,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8597,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8648,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8752,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Segments\/ResolvedSegment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8902,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 69,
+      "length": 7,
+      "value": "\"https\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 189,
+      "length": 16,
+      "value": "\"api.uptick.com\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 251,
+      "length": 33,
+      "value": "\"\/places\/integrationId\/flows\/new\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 312,
+      "length": 12,
+      "value": "\"first_name\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Colors.swift",
       "kind": "StringLiteral",
       "offset": 82,
       "length": 9,
       "value": "\"Primary\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Colors.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Colors.swift",
       "kind": "StringLiteral",
       "offset": 466,
       "length": 12,
       "value": "\"NormalText\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Colors.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Colors.swift",
       "kind": "StringLiteral",
       "offset": 546,
       "length": 11,
       "value": "\"Secondary\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Colors.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Colors.swift",
       "kind": "StringLiteral",
       "offset": 643,
       "length": 9,
       "value": "\"Subdued\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Colors.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Colors.swift",
       "kind": "StringLiteral",
       "offset": 730,
       "length": 12,
       "value": "\"Monochrome\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Colors.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Colors.swift",
       "kind": "FloatLiteral",
       "offset": 822,
       "length": 4,
       "value": "0.95"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Colors.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Colors.swift",
       "kind": "FloatLiteral",
       "offset": 835,
       "length": 4,
       "value": "0.95"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Colors.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Colors.swift",
       "kind": "FloatLiteral",
       "offset": 847,
       "length": 4,
       "value": "0.95"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/Colors.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Colors.swift",
       "kind": "FloatLiteral",
       "offset": 860,
       "length": 3,
       "value": "1.0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 508,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 625,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 705,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 773,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 879,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 936,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 995,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1069,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1182,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1250,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1322,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1410,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1495,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1565,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1691,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1774,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1848,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1977,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Resource\/UIView+Layout.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2063,
-      "length": 1,
-      "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Services\/HTTP\/NetworkManager.swift",
@@ -3767,6 +3878,20 @@
       "offset": 140,
       "length": 4,
       "value": "\"dl\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Services\/HTTP\/NetworkManager.swift",
+      "kind": "StringLiteral",
+      "offset": 3086,
+      "length": 14,
+      "value": "\"CFBundleName\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Services\/HTTP\/NetworkManager.swift",
+      "kind": "StringLiteral",
+      "offset": 3170,
+      "length": 17,
+      "value": "\"CFBundleVersion\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/Services\/HTTP\/HTTPStatusCode.swift",
@@ -3825,46 +3950,46 @@
       "value": "\"POST\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v2\/Models\/SegmentData.swift",
-      "kind": "StringLiteral",
-      "offset": 262,
-      "length": 14,
-      "value": "\"block_layout\""
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickService.swift",
+      "kind": "Dictionary",
+      "offset": 1150,
+      "length": 3,
+      "value": "[]"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v2\/Models\/SegmentData.swift",
-      "kind": "StringLiteral",
-      "offset": 293,
-      "length": 15,
-      "value": "\"inline_layout\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/v1\/Models\/OfferModel.swift",
-      "kind": "BooleanLiteral",
-      "offset": 4778,
-      "length": 5,
-      "value": "false"
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickService.swift",
+      "kind": "FloatLiteral",
+      "offset": 1374,
+      "length": 3,
+      "value": "0.1"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickService.swift",
       "kind": "StringLiteral",
-      "offset": 932,
+      "offset": 1411,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickService.swift",
-      "kind": "Array",
-      "offset": 1192,
-      "length": 2,
+      "kind": "Dictionary",
+      "offset": 1812,
+      "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickService.swift",
       "kind": "BooleanLiteral",
-      "offset": 1299,
+      "offset": 2008,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/UptickService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2229,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/ios-sdk\/UptickSDK\/ShimmerView.swift",
